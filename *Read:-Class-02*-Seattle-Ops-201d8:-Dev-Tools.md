@@ -12,6 +12,10 @@ Which can then be used to track various versions of a project. Multiple ‘commi
 
 Visual Studio code matters because being comfortable working with a text editor will be essential for certain cybersecurity roles. Writing  scripts / code, & debugging will be part of the job.
 
+
+##Things I want to know:
+I would like to fully understand Github & VS code so I can feel comfortable and use them to their full potential.
+
 VS code supports multiple code languages and projects live inside folders and are worked inside the editor its self. VS codes has many powerful features, tools, & extensions inside the command pallet to make developing, & running code easier. 
 
 VS code can be customized with extensions to add tools, coding languages, preferences, etc. 
