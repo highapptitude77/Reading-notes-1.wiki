@@ -2,6 +2,8 @@ Wayne Brandon
 06/05/2023
 
 
+This topic is important because NAT is an essential tool in modern networking. NAT helps organizations save public IP addresses, which are limited resources, and provides secure communication between networks. NAT also helps hide the private IP addresses used within the organization so that they are not visible to the internet, which further strengthens security. To make sure that NAT is working properly, organizations need to make sure their router has enough resources and IP addresses allocated for NAT use.
+
 1. What is the main purpose for implementing NAT on a network?
 
 - the main purpose is to conserve public IP addresses. NAT allows a single IP address to be used to represent multiple addresses to be used in an organizations network. Also, NAT helps hide the IP addresses of devices, which provides for additional security.
